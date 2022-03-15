@@ -56,7 +56,63 @@ mvn --version
     source /etc/profile.d/maven.sh
     mvn -version
     ```
+### Setup of Maven and Apache Maven on macOS
+
+- Using SDKMAN!
     
+    ```bash
+    sdk install maven
+    
+    # verify version:
+    mvn -version
+    ```
+    
+- Using Homebrew
+    
+    ```bash
+    brew install maven
+    
+    # verify version:
+    mvn -version
+    ```
+    
+- Manually installing Maven
+    1. Go to [https://maven.apache.org/download.cgi#downloading-apache-maven-3-8-5](https://maven.apache.org/download.cgi#downloading-apache-maven-3-8-5). 
+    2. Select and download a file by own preference e.g. `apache-maven-3.8.5-bin.tar.gz`.
+    3. Extract the file to the current user’s home directory
+        
+        ```bash
+        > pwd 
+        
+        # In this example, the ${username} is mkyong
+        /Users/${username}/Downloads
+        
+        > tar -xvzf apache-maven-3.6.3-bin.tar.gz -C ~
+        ```
+        
+        The Maven folder gets located at `/Users/${username}/apache-maven-3.6.3`
+        
+    4. Now the environment variables have to be set for `MAVEN_HOME` and updated for `PATH`.
+        1. For `zsh` open the profile via
+            
+            ```bash
+            > nano .zshrc
+            ```
+            
+        2. Append the following to the zsh-profile
+            
+            ```bash
+            export MAVEN_HOME=~/apache-maven-3.6.3
+            export PATH=$PATH:$MAVEN_HOME/bin
+            ```
+            
+        3. Source to save the changes
+            
+            ```bash
+            source .zshrc
+            ```
+            
+    5. Verify correct installation with `mvn -version`.
 
 ### About Maven plugins and initializing the project
 
