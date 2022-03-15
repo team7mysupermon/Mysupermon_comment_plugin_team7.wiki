@@ -1,1 +1,3 @@
-Welcome to the Mysupermon_comment_plugin_team7 wiki!
+# Team7MySuperMon
+This project is developed in context of the course 'Industrial Software Engineering' at the IT-University of Copenhagen in corporation with Devaten.
+
