@@ -1,22 +1,16 @@
 ### Setup of Maven on Windows:
 
-Go to website
-
-[https://maven.apache.org/](https://maven.apache.org/) 
-
-Go to downloads
-
-Download the binary zip archive
-
-Extract bin folder
-
-Add a path to the bin folder inside the maven folder
-
-Check with command 
-
-```kotlin
-mvn --version
-```
+1. Go to website
+2. [https://maven.apache.org/](https://maven.apache.org/) 
+3. Go to downloads
+4. Download the binary zip archive
+5. Extract bin folder
+6. Add a path to the bin folder inside the maven folder
+7. Check with command 
+    
+    ```kotlin
+    mvn --version
+    ```
 
 ### Setup of Maven and Apache Maven on Ubuntu:
 
