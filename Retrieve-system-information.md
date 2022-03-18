@@ -135,15 +135,14 @@ systeminfo [/s <computer> [/u <domain>\<username> [/p <password>]]] [/fo {TABLE 
     - Install Date,
     - System uptime data,
     - BIOS version,
-
-- Available physical memory,
-- Processor model,
-- Hotfixes installed,
-- Network cards information,
-- Domain name of the computer,
-- System Locale,
-- Time Zone
-- ...
+    - Available physical memory,
+    - Processor model,
+    - Hotfixes installed,
+    - Network cards information,
+    - Domain name of the computer,
+    - System Locale,
+    - Time Zone
+    - ...
 
 ## Postgresql
 
@@ -151,7 +150,7 @@ systeminfo [/s <computer> [/u <domain>\<username> [/p <password>]]] [/fo {TABLE 
 
 - functions that extract session and system information
 
-   ![SQL functions for extracting session and system information](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/60dcb49f-14f2-4769-98b4-6bedd16e2d27/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T182828Z&X-Amz-Expires=86400&X-Amz-Signature=03dc0b379376ca33a4d29ec52b36527ea3b9b7a8da14fb9152ac8d10de8d04e6&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+   ![SQL functions for extracting session and system information](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/60dcb49f-14f2-4769-98b4-6bedd16e2d27/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220318%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220318T091507Z&X-Amz-Expires=86400&X-Amz-Signature=f43c908206e610579a60a29c4976511253c173cfb285f256efa589da87896d4e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 (The `current_user` is the user identifier that is applicable for permission checking.)
 
