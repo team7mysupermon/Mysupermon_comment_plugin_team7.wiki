@@ -123,15 +123,15 @@ Click “New project”, and select Maven. Check the “Create from archetype”
 
 The archetype we use is the one shown in the window:
 
-   ![Archetype used](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2058b947-518a-4be7-ace8-a74483cea3f8/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T183217Z&X-Amz-Expires=86400&X-Amz-Signature=1beeaa49dd3b3341535d737a2fff39921999362290f955ca92cf5ade0e0ef0ad&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+   ![Archetype used](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/java_plugins/java_plugin_1.png)
 
 Click next and name the project “example-maven-plugin”. Fill out the following archetype settings. Some may automatically be initialized. Then click next.
 
-   ![Setting name and archetype settings](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/53c455ad-693e-4975-b2f1-8f13be46c50e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T183325Z&X-Amz-Expires=86400&X-Amz-Signature=ca5d739f9cd513c1eac9c2d740cf93eb2e3559dd821c73359c58b1e05d87ea63&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+   ![Setting name and archetype settings](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/java_plugins/java_plugin_2.png)
 
 Finally, you should be taken to the last page:
 
-    ![Finish up settings](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1ec89e26-2c40-469d-ad8e-3f4fc4850356/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T183413Z&X-Amz-Expires=86400&X-Amz-Signature=3b517899fba673db9e0371be38f9e4827b8999c2784a7e35776c998621442dcb&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+    ![Finish up settings](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/java_plugins/java_plugin_3.png)
 
 It should be looking a lot like this. MAVEN NEEDS TO BE INSTALLED HERE!
 
@@ -192,7 +192,7 @@ In general you need 4 things:
 
 For the host application to treat all plugins the same way, you define an interface that the plugins need to implement
 
-   ![Defining API methods](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3a378f33-d36a-45ce-949f-74c93ad10c75/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T183510Z&X-Amz-Expires=86400&X-Amz-Signature=8e296c0ea87bd5820149f9aea680cd33a9b3ce0b30b172403fc9146e4b58525d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+   ![Defining API methods](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/java_plugins/java_plugin_4.png)
 
 ### The plugin acquistion
 
@@ -243,7 +243,7 @@ Each calls the trusted method, which checks whether the executing code runs insi
 
 - If it is, meaning the code currently running is plugin code, an exception is thrown
     
-    ![UML diagrams of initialization of plugin, and the runPlugin method](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4b3d2fa3-8dec-4c14-8005-ac3b303d4a58/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T183450Z&X-Amz-Expires=86400&X-Amz-Signature=69dc3e42bf531463ad1821c9e2a35ba00122ff9bd018934c8813b4c68f8db13d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+    ![UML diagrams of initialization of plugin, and the runPlugin method](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/java_plugins/java_plugin_5.png)
     
 
 ## What is Maven?
