@@ -123,7 +123,7 @@ try {
 systeminfo [/s <computer> [/u <domain>\<username> [/p <password>]]] [/fo {TABLE | LIST | CSV}] [/nh]
 ```
 
-   ![System info parameters](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/11b65e03-20c8-454c-8c03-2d14d36e1b4a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220315%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220315T182624Z&X-Amz-Expires=86400&X-Amz-Signature=5f1489170c7ab236edb6ed1ef3075ebbd7850489cb474034495ccbc40bd84801&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+   ![System info parameters](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/retrieve_system_information/retrieve_system_information_1.png)
 
 **[Get System information from command line using Systeminfo command](https://www.windows-commandline.com/system-information-systeminfo-command/)**
 
@@ -150,7 +150,7 @@ systeminfo [/s <computer> [/u <domain>\<username> [/p <password>]]] [/fo {TABLE 
 
 - functions that extract session and system information
 
-   ![SQL functions for extracting session and system information](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/60dcb49f-14f2-4769-98b4-6bedd16e2d27/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220318%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220318T091507Z&X-Amz-Expires=86400&X-Amz-Signature=f43c908206e610579a60a29c4976511253c173cfb285f256efa589da87896d4e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+   ![SQL functions for extracting session and system information](https://github.com/team7mysupermon/Mysupermon_comment_plugin_team7/blob/main/wiki_images/retrieve_system_information/retrieve_system_information_2.png)
 
 (The `current_user` is the user identifier that is applicable for permission checking.)
 
