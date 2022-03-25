@@ -71,4 +71,4 @@ Must be accepted by Mikko that client-code interaction is required to a unknown 
 
 # Hibernate
 
-We will investigate if Hibernate provides functionality for retrieving class, package and method infromation.
+We will investigate if Hibernate provides functionality for retrieving class, package and method information.
