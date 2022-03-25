@@ -68,3 +68,7 @@ The client inserts the desired classnames for analysis, and the input is used to
 ### Conclusion
 
 Must be accepted by Mikko that client-code interaction is required to a unknown extend.
+
+# Hibernate
+
+We will investigate if Hibernate provides functionality for retrieving class, package and method infromation.
