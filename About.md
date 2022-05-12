@@ -3,4 +3,7 @@ This project is developed in context of the course 'Industrial Software Engineer
 The project is a library that replaces the NamedParameterJDBC template from Spring and does everything it does, but adds comments to each query, that will be displayed in the MySuperMon console.
 
 # The Group
-The group consists of 7 developers from ITU on their 4. semester of Software Development and 1 Scrum Master on the 2. semester of XXX
+The group consists of 7 developers from ITU on their 4. semester of Software Development and 1 Scrum Master on the 2. semester of XXX.
+
+# The Company
+The company is Devaten, a company founded in 2013 and located in Finland. The focus of Devaten is to improve database application performance early during software development. 
